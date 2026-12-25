@@ -1,0 +1,35 @@
+# Windows system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Microsoft Office temporary files
+~$*.xlsx
+~$*.xls
+~$*.docx
+*.tmp
+*.temp
+
+# Excel lock files
+.~lock.*.xlsx#
+.~lock.*.xls#
+
+# Logs
+*.log
+
+# Environment / credentials
+.env
+*.env
+secrets.*
+
+# Node / Python (if any tooling added later)
+node_modules/
+__pycache__/
+*.pyc
+.venv/
